@@ -444,14 +444,14 @@ ssh = ["bcrypt (>=3.1.5)"]
 
 [[package]]
 name = "idna"
-version = "3.21"
+version = "3.22"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "test"]
 files = [
-    {file = "idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"},
-    {file = "idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"},
+    {file = "idna-3.22-py3-none-any.whl", hash = "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"},
+    {file = "idna-3.22.tar.gz", hash = "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"},
 ]
 
 [package.extras]
@@ -1000,14 +1000,14 @@ watchdog = ["watchdog (>=2.3)"]
 
 [[package]]
 name = "xmltodict"
-version = "1.0.6"
+version = "1.1.1"
 description = "Makes working with XML feel like you are working with JSON"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["test"]
 files = [
-    {file = "xmltodict-1.0.6-py3-none-any.whl", hash = "sha256:5f589176a225584a0f8332ccf58af15d6188339ab1b8700e49ec7b08ba34c29e"},
-    {file = "xmltodict-1.0.6.tar.gz", hash = "sha256:396182a5be302c02b50e7bc0f82bc08e12b82c351454318813cc4f1ce2a61c39"},
+    {file = "xmltodict-1.1.1-py3-none-any.whl", hash = "sha256:6bf5d7f787c3faa3d6925421162bc403bc8bc8294a915cbf710b23f3b7beed96"},
+    {file = "xmltodict-1.1.1.tar.gz", hash = "sha256:3a039b00d42d599c1d558cfde30e53b803f3cb4328631b56cd2b154f86998445"},
 ]
 
 [package.extras]
